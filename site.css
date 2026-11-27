@@ -716,7 +716,7 @@ html,body{background:#fff}
 /* Use the exact supplied logo ornament, cropped without the wordmark */
 @media(min-width:801px){
  .contact-content-grid:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 30' preserveAspectRatio='none'%3E%3Cpath d='M0 24H1000' fill='none' stroke='%2377796f' stroke-width='1'/%3E%3C/svg%3E")}
- .contact-content-grid:after{content:"";position:absolute;z-index:1;top:-20px;left:50%;width:120px;height:45px;transform:translateX(-50%);background:#fff url("assets/ferforje-divider-symbol.png") center/100% 100% no-repeat}
+ .contact-content-grid:after{content:"";position:absolute;z-index:1;top:-20px;left:50%;width:120px;height:45px;transform:translateX(-50%);background:#fff url("assets/ferforje-divider-symbol.webp") center/100% 100% no-repeat}
 }
 /* Center the two contact section headings on mobile only */
 @media(max-width:760px){.contact-info-panel h2,.contact-hours h2{text-align:center!important}}
@@ -1375,7 +1375,6 @@ body:has([data-hero-slideshow]) .hero-media:after{display:none!important}
 @media(min-width:761px){.hero-media[data-hero-slideshow] .hero-desktop-video{display:block!important;position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center;background:#111}.hero-media[data-hero-slideshow] .hero-collage-slide,.hero-media[data-hero-slideshow] .hero-slide-nav{display:none!important}}@media(max-width:760px){.hero-media[data-hero-slideshow] .hero-desktop-video{display:none!important}}
 
 
-.hero-media[data-hero-slideshow] .hero-desktop-video{display:block!important;position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center;background:#111}.hero-media[data-hero-slideshow] .hero-collage-slide,.hero-media[data-hero-slideshow] .hero-slide-nav{display:none!important}
 
 
 @media(max-width:760px){.hero-media[data-hero-slideshow] .hero-desktop-video{display:none!important}.hero-media[data-hero-slideshow] .hero-collage-slide{display:block!important}.hero-media[data-hero-slideshow] .hero-collage-slide img{position:absolute;inset:0;opacity:0;transition:opacity .22s ease}.hero-media[data-hero-slideshow] .hero-collage-slide img.is-mobile-active{opacity:1}.hero-media[data-hero-slideshow] .hero-collage-slide img+img{border-left:0}}
@@ -1429,7 +1428,7 @@ footer .footer-desktop-hide{display:none!important}
  .hero-media[data-hero-slideshow] .hero-collage-slide img{transform:translateY(calc(var(--hero-frame-shift,0%) - .6%)) scale(1.03)!important}
  .home-mobile-video{display:block;margin:0 auto;width:100%;max-width:none;padding:86px 4px 8px}
  .home-mobile-video-frame{position:relative;aspect-ratio:auto;height:calc(58.14vw + 12px);overflow:hidden;background:#161714;border-radius:3px;isolation:isolate}
- .home-mobile-video-frame:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:url('assets/ferforje-video-frame.png') center/100% 100% no-repeat}
+ .home-mobile-video-frame:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:url('assets/ferforje-video-frame.webp') center/100% 100% no-repeat}
  .home-mobile-video-frame>.home-mobile-video-player{position:absolute;inset:0!important;width:100%!important;height:100%!important;z-index:1;display:block!important;opacity:1!important;visibility:visible!important;object-fit:cover!important;object-position:center center!important;transform:none!important;transform-origin:center!important}
 }.home-category-number{display:none!important}.home-category-card{grid-template-rows:auto auto!important}.home-category-card strong{grid-column:1/-1!important;grid-row:2!important;align-self:center!important;justify-self:stretch!important;max-width:100%!important;padding:16px 24px 24px!important;text-align:center!important}.home-category-arrow{position:absolute!important;right:14px!important;bottom:12px!important;grid-column:auto!important;grid-row:auto!important;padding:0!important}
 
